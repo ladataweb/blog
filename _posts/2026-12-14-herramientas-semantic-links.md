@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: '[Fabric] Herramientas de semantic-link labs'
