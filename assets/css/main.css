@@ -431,7 +431,7 @@ a:hover {
   align-items: center;
   min-height: 42px;
   padding: 0.7rem 1rem;
-  border-radius: 999px;
+  border-radius: 10px;
   background: var(--accent-dark);
   color: #fff;
   font-weight: 700;
